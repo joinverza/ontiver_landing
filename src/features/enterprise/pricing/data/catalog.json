@@ -363,6 +363,7 @@
         "amlScreenOverage": null,
         "monitoringOverage": null,
         "request": null,
+        "faceCheck": null,
         "highlights": [
           "100 test verifications every month",
           "Simulated NIN, BVN, document and face-match results",
@@ -378,6 +379,7 @@
         "amlScreenOverage": null,
         "monitoringOverage": null,
         "request": 0.3,
+        "faceCheck": 0.08,
         "highlights": [
           "400 verifications included each month",
           "$0.35 per additional verification",
@@ -393,6 +395,7 @@
         "amlScreenOverage": 0.35,
         "monitoringOverage": null,
         "request": 0.25,
+        "faceCheck": 0.08,
         "highlights": [
           "1,000 verifications included each month",
           "$0.32 per additional verification",
@@ -408,6 +411,7 @@
         "amlScreenOverage": 0.35,
         "monitoringOverage": 0.05,
         "request": 0.2,
+        "faceCheck": 0.08,
         "highlights": [
           "2,500 verifications included each month",
           "$0.30 per additional verification",
@@ -423,6 +427,7 @@
         "amlScreenOverage": null,
         "monitoringOverage": null,
         "request": null,
+        "faceCheck": null,
         "highlights": [
           "Volume pricing and annual contracts",
           "Everything in Compliance",
@@ -440,6 +445,7 @@
         "amlScreenOverage": null,
         "monitoringOverage": null,
         "request": null,
+        "faceCheck": null,
         "highlights": [
           "100 test verifications every month",
           "Simulated NIN, BVN, document and face-match results",
@@ -455,6 +461,7 @@
         "amlScreenOverage": null,
         "monitoringOverage": null,
         "request": 399,
+        "faceCheck": 106,
         "highlights": [
           "400 verifications included each month",
           "₦465 per additional verification",
@@ -470,6 +477,7 @@
         "amlScreenOverage": 465,
         "monitoringOverage": null,
         "request": 332,
+        "faceCheck": 106,
         "highlights": [
           "1,000 verifications included each month",
           "₦425 per additional verification",
@@ -485,6 +493,7 @@
         "amlScreenOverage": 465,
         "monitoringOverage": 66,
         "request": 266,
+        "faceCheck": 106,
         "highlights": [
           "2,500 verifications included each month",
           "₦399 per additional verification",
@@ -500,6 +509,7 @@
         "amlScreenOverage": null,
         "monitoringOverage": null,
         "request": null,
+        "faceCheck": null,
         "highlights": [
           "Volume pricing and annual contracts",
           "Everything in Compliance",

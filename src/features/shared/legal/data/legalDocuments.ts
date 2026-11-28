@@ -11,7 +11,7 @@ export type LegalDocument = {
   sections: LegalSection[];
 };
 
-export const LEGAL_LAST_UPDATED = "16 November 2026";
+export const LEGAL_LAST_UPDATED = "29 November 2026";
 
 export const legalEntity = {
   name: "Qynara Technologies Limited",
@@ -55,6 +55,7 @@ export const legalDocuments: Record<string, LegalDocument> = {
           "Payment details for paid plans: billing contact, plan and invoice history, and the card brand and last four digits returned by our payment processor. We never receive or store full card numbers.",
           "Support and communications: messages you send us, support tickets, waitlist and newsletter sign-ups.",
           "Technical data: IP address, device and browser type, request logs, security events, and error reports.",
+          "Face checks for work: when an organisation you work with asks you to confirm it's you, for example before a shift or a delivery, the selfie and short liveness capture you take, and the result of the check (whether it matched), when it happened, the occasion and the organisation's own reference for the shift or job. Ontiver does not keep the selfie or the liveness capture.",
           "Sign-in approvals: when you sign in to a website by scanning its code with the Ontiver app or approving on your phone, the website's name and address, the browser's type, and the browser's approximate location (city and country, worked out from its IP address), so your phone can show you who is asking before you approve. We never use your phone's location for this.",
           "Sign-in with Google or Apple: the account identifier, name and email those providers share with your permission.",
           "Progress in the app: your setup steps, badges, privacy check-ups, and your answers to the scam-awareness lessons, including which red flags you found. These are private to you.",
@@ -102,10 +103,11 @@ export const legalDocuments: Record<string, LegalDocument> = {
       {
         heading: "Biometric and other sensitive data",
         paragraphs: [
-          "Face images, liveness video and face-comparison data are sensitive personal data. We process them only with your explicit consent and only to confirm that you are the person on the identity record or document or, if you agree to re-verification, that you are still that person.",
+          "Face images, liveness video and face-comparison data are sensitive personal data. We process them only with your explicit consent and only to confirm that you are the person on the identity record or document or, if you agree to re-verification or to a face check an organisation you work with asks for, that you are still that person.",
           "Liveness media is deleted within 6 hours and identity document images within 24 hours of the check. Unless you agree to re-verification, we keep the result of the check, not the biometric data itself.",
           "If you agree to re-verification, we keep your 3D face template and its audit images on our private face-check server, so organisations you connect to can ask you to confirm it's still you. We keep them until you withdraw consent or delete your account. Organisations never receive them; they receive only the result. If you don't agree, face-comparison templates are deleted within 24 hours of the check.",
           "If you agree to re-verification, we also keep protected hashes of the details you verified, so an ID scan can be compared with them. The photo of your ID and the details read from it are deleted after the comparison.",
+          "Face checks for work: an organisation you work with, such as a delivery or ride platform, can ask you to confirm it's still you, for example at the start of a shift, so nobody else can work under your account. You take a selfie with a short liveness capture, either on a page Ontiver hosts (where you agree to each check) or in the organisation's own app (where the organisation must tell you and get your agreement first). The selfie is compared with the reference selfie kept by our verification partner, Smile ID, from your own identity verification. Ontiver does not keep the selfie or the liveness capture; the organisation receives only the result. You are told in the Ontiver app after every check, so you can report one you didn't take. If several checks in a row don't match, the organisation can pause your work pass until it confirms who you are in person. The organisation must offer you another way to prove who you are, and remains responsible for any decision it makes based on a check.",
         ],
       },
       {
@@ -124,6 +126,7 @@ export const legalDocuments: Record<string, LegalDocument> = {
           "Businesses you choose to share a proof with, and only the fields you approve, for the purpose and period shown when you approve.",
           "Other Ontiver users, only for invites: if you switch on your invite code and choose to appear, the leaderboard shows your chosen name, your profile photo if you allow it, your points and rank. The person who invited you sees your first name and initial and whether you have finished verifying, never your identity numbers or documents. Nobody sees who you invited.",
           "The business that asked you to verify, which receives the results of the checks it requested.",
+          "An organisation you work with that asks for a face check, which receives only the result (matched or not), never your selfie.",
           "Identity and screening providers: Smile ID, and authorised sources of government and bank identity records such as NIN and BVN records.",
           "Communication providers: Resend for email and Sendexa for SMS and WhatsApp verification codes.",
           "NIPOST, for postcode lookups. We send only the postcode or coordinates, never your name.",
@@ -157,6 +160,7 @@ export const legalDocuments: Record<string, LegalDocument> = {
           "Address checks: the precise location and the address you declared are erased 30 days after a check ends without a proof, is replaced by a newer one, or its proof is revoked.",
           "Email preferences: if you unsubscribe, we keep only a one-way fingerprint of your email address so we never email you marketing again, not the address itself.",
           "Audit records of verifications, approvals and sharing: 7 years, to meet anti-money laundering and dispute-resolution requirements.",
+          "Face check results (whether it matched, when, the occasion and the organisation's reference, never the selfie): 12 months. Face check links: 90 days. A pause on your work pass is kept while it is in force, and for 12 months after it is lifted.",
           "Sign-in approval records (the website, the browser's type and its approximate location): 90 days, so we can look into a sign-in you report. The audit record that a sign-in happened is kept with the audit records above.",
           "Badges, lesson answers, invite records and points: while your account is open. When you delete your account they are deleted; if you invited someone or were invited, the other person keeps their points, and your name is removed from their list.",
           "Invite fingerprints (a keyed fingerprint of a NIN or BVN, never the number): deleted 30 days after each invite programme ends. If you delete your account while a programme is running, we keep your fingerprint until then with nothing that links it to you or your account, so it can only stop the same identity being counted twice in that programme. It is never kept for more than 24 months, and after it is deleted you can rejoin and take part in a later programme.",
@@ -251,6 +255,7 @@ export const legalDocuments: Record<string, LegalDocument> = {
         bullets: [
           "Have a lawful basis, and where required consent, for every person you ask to verify, and tell them how their data will be used.",
           "Request only the checks and fields you need for the stated purpose.",
+          "If you use face checks for the people who work with you, tell them before you start what you check, when and why, and what happens if a check fails; get their agreement to each check you capture in your own app; offer another way to prove who they are, such as a check in person; use the results only to confirm who is working, not to monitor them beyond that; and remain responsible for any decision you make based on a check.",
           "Keep API secrets on your servers, never in browser or mobile code, and rotate them if they may have been exposed.",
           "Comply with the Nigeria Data Protection Act 2023 and any other data protection law that applies to you, and with the data processing terms that form part of your agreement with us.",
           "Respect the request limits of your plan and our documented rate limits.",
