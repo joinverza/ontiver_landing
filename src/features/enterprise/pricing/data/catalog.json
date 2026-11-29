@@ -350,6 +350,36 @@
       }
     }
   ],
+  "volumePricing": {
+    "bands": [
+      {
+        "fromUnit": 1,
+        "toUnit": 10000,
+        "percent": 100
+      },
+      {
+        "fromUnit": 10001,
+        "toUnit": 50000,
+        "percent": 85
+      },
+      {
+        "fromUnit": 50001,
+        "toUnit": 200000,
+        "percent": 70
+      },
+      {
+        "fromUnit": 200001,
+        "toUnit": null,
+        "percent": 55
+      }
+    ],
+    "appliesTo": [
+      "verifications",
+      "workflow_requests",
+      "face_checks"
+    ],
+    "contractPlansExcluded": true
+  },
   "currencies": [
     "USD",
     "NGN"
