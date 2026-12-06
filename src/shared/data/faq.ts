@@ -1,3 +1,5 @@
+import { PLAY_STORE_URL } from "./appStores";
+
 const SANDBOX_SIGNUP_URL = `${(import.meta.env.VITE_ONTIVER_PORTAL_URL || "https://portal.ontiver.com").replace(/\/+$/, "")}/portal/signup`;
 
 export type FAQItem = {
@@ -17,6 +19,11 @@ export const faqGroups: FAQGroup[] = [
         answer:
           "Each paid plan has a monthly fee that includes a set number of verifications and API requests, and verifications above the allowance are billed at your plan's rate. Our team quotes the fee and rate for your volume, so contact sales for pricing. Enterprise is priced on volume in an annual contract.",
         link: { label: "Contact sales", to: "/enterprise/contact?plan=growth" },
+      },
+      {
+        question: "Do the people we verify pay anything?",
+        answer:
+          "No. The Ontiver app is free for individuals to download and use. Your organisation pays for the business dashboards and API: the plan fee and the verifications you run.",
       },
       {
         question: "Is Sandbox really free?",
@@ -104,8 +111,22 @@ export const individualFaqGroups: FAQGroup[] = [
           "With supported businesses and platforms. As more partners integrate Ontiver, your proof becomes useful in more places.",
       },
       {
-        question: "Is Ontiver free for individuals?",
-        answer: "Individual pricing has not been announced. We'll share the details before launch.",
+        question: "Is the Ontiver app free?",
+        answer:
+          "Yes. The app is free to download and use. You don't pay to verify yourself, keep your proof or approve a request.",
+        link: { label: "Download the app", to: "/download" },
+      },
+      {
+        question: "Where can I download Ontiver?",
+        answer:
+          "On Google Play now. The iPhone app is coming soon to the App Store. Only download Ontiver from the official stores, and never share your PIN, password or one-time code with anyone.",
+        link: { label: "Get it on Google Play", to: PLAY_STORE_URL },
+      },
+      {
+        question: "Is the app the same as the business dashboard?",
+        answer:
+          "No. The mobile app is for people, and it's free. The business dashboards and API are for organisations that verify customers, staff or partners. They are paid plans, with a free Sandbox for testing.",
+        link: { label: "See business plans", to: "/enterprise/pricing" },
       },
     ],
   },

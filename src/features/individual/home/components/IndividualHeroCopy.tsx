@@ -2,6 +2,7 @@ import ActionIcon from "../../../../shared/components/ui/ActionIcon";
 import { ShieldCheck } from "../../../../shared/components/ui/icons";
 import { Link } from "react-router-dom";
 import HeroActions from "../../../shared/home/components/HeroActions";
+import StoreBadges from "../../../../shared/components/ui/StoreBadges";
 
 const IndividualHeroCopy = () => (
   <div className="individual-hero-copy">
@@ -19,9 +20,7 @@ const IndividualHeroCopy = () => (
         long — instead of uploading the same documents everywhere.
       </p>
       <div className="individual-hero-assurance">
-        <p className="text-meta text-[#526058]">
-          Join the waitlist for the planned identity wallet.
-        </p>
+        <StoreBadges className="individual-hero-stores" />
         <Link to="/security" className="individual-hero-security">
           <ShieldCheck size={20} aria-hidden="true" />
           <span>You choose which claims to share.</span>

@@ -32,7 +32,7 @@ const PhotoCTA = ({
           <p className="text-subtitle text-white/80">
             {to.startsWith("/enterprise")
               ? "Bring one onboarding challenge. Together, we can map the evidence, consent, and review steps for a focused pilot."
-              : "Get updates on the planned identity wallet, where every request starts with your choice about what to share."}
+              : "Free to download on Google Play, with iPhone coming soon. Every request starts with your choice about what to share."}
           </p>
         </div>
       </div>

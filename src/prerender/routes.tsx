@@ -6,10 +6,12 @@ export type PrerenderRoute = {
   Component: typeof App;
 };
 
-// The pricing alias renders directly but is deliberately absent from the sitemap.
-export const prerenderRoutes: PrerenderRoute[] = [...staticRoutes, { path: "/pricing" }].map(
-  ({ path }) => ({
-    path,
-    Component: App,
-  }),
-);
+// The pricing and waitlist aliases render directly but are deliberately absent from the sitemap.
+export const prerenderRoutes: PrerenderRoute[] = [
+  ...staticRoutes,
+  { path: "/pricing" },
+  { path: "/waitlist" },
+].map(({ path }) => ({
+  path,
+  Component: App,
+}));

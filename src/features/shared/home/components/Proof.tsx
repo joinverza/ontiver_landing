@@ -10,6 +10,7 @@ import {
   regulatoryCredentials,
 } from "../../../../shared/data/proof";
 import type { Audience } from "../../../../shared/lib/audience";
+import { DOWNLOAD_PATH } from "../../../../shared/data/appStores";
 
 export const PartnerStrip = ({ audience = "enterprise" }: { audience?: Audience }) => {
   const partners = customerProof.filter(isPublishedProof);
@@ -53,15 +54,16 @@ export const PartnerStrip = ({ audience = "enterprise" }: { audience?: Audience 
                 Preparing our first pilots
               </p>
               <p className="mt-3 text-body text-[#526058]">
-                We're building Ontiver's first partner workflows now. Join the waitlist to be
-                notified as supported businesses go live.
+                {audience === "enterprise"
+                  ? "We're building Ontiver's first partner workflows now."
+                  : "The Ontiver app is free on Google Play, with iPhone coming soon. More businesses join as their workflows go live."}
               </p>
             </div>
             <Link
-              to={audience === "enterprise" ? "/enterprise/contact" : "/waitlist"}
+              to={audience === "enterprise" ? "/enterprise/contact" : DOWNLOAD_PATH}
               className="inline-flex shrink-0 items-center gap-2 text-sm font-semibold"
             >
-              {audience === "enterprise" ? "Explore a pilot" : "Join the Waitlist"}
+              {audience === "enterprise" ? "Explore a pilot" : "Get the App"}
               <ActionIcon size={16} />
             </Link>
           </div>

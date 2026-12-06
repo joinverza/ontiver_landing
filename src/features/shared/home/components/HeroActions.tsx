@@ -1,6 +1,7 @@
 import ActionIcon from "../../../../shared/components/ui/ActionIcon";
 import { Link } from "react-router-dom";
 import type { Audience } from "../../../../shared/lib/audience";
+import { DOWNLOAD_PATH } from "../../../../shared/data/appStores";
 
 const HeroActions = ({
   audience,
@@ -30,8 +31,8 @@ const HeroActions = ({
         </>
       ) : (
         <>
-          <Link to="/waitlist" className={primary}>
-            Join the Waitlist
+          <Link to={DOWNLOAD_PATH} className={primary}>
+            Download Free
             <ActionIcon size={17} />
           </Link>
           <Link to="/how-it-works" className={secondary}>

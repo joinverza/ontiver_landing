@@ -31,6 +31,7 @@ function normalizePath(pathname: string) {
   const path = pathname.length > 1 ? pathname.replace(/\/+$/, "") : "/";
   if (path === "/blog" || path === "/resources/blogs") return "/blogs";
   if (path === "/pricing") return "/enterprise/pricing";
+  if (path === "/waitlist") return "/download";
   const legacyUseCase = path.match(/^\/use-cases\/([^/]+)$/);
   if (legacyUseCase) return `/enterprise/use-cases/${legacyUseCase[1]}`;
   const articleAlias = path.match(/^\/(?:blog|resources\/blogs)\/([^/]+)$/);
@@ -50,7 +51,12 @@ export function getSeoMeta(pathname: string): SeoMeta {
       canonicalPath: path,
       image: DEFAULT_IMAGE,
       type: "article",
-      structuredData: { "@context": "https://schema.org", "@type": "Blog", name: "Ontiver Blog", publisher: baseOrganization },
+      structuredData: {
+        "@context": "https://schema.org",
+        "@type": "Blog",
+        name: "Ontiver Blog",
+        publisher: baseOrganization,
+      },
     };
   }
   if (articleMatch && bundledArticle) {
@@ -140,10 +146,10 @@ export function getSeoMeta(pathname: string): SeoMeta {
       image: DEFAULT_IMAGE,
       type: "website",
     },
-    "/waitlist": {
-      title: "Join the Early Access Waitlist | Ontiver",
+    "/download": {
+      title: "Download the Ontiver App, Free | Ontiver",
       description:
-        "Join the Ontiver waitlist for early access updates about reusable identity and sharing on your terms.",
+        "Ontiver is free to download on Google Play, with iPhone coming soon. Verify once with your NIN or BVN, keep your proof in your own vault, and approve every share.",
       image: DEFAULT_IMAGE,
       type: "website",
     },
@@ -227,7 +233,7 @@ export function getSeoMeta(pathname: string): SeoMeta {
     "/contact": {
       title: "Contact and Support for Individuals | Ontiver",
       description:
-        "Ask Ontiver about individual early access, reusable identity, consent, privacy, and supported credential-sharing journeys.",
+        "Ask Ontiver about the app, reusable identity, consent, privacy, and supported credential-sharing journeys.",
       image: DEFAULT_IMAGE,
       type: "website",
     },

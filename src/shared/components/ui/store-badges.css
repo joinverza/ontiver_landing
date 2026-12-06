@@ -1,0 +1,106 @@
+.store-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.store-badge {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  min-height: 3.5rem;
+  min-width: 11.5rem;
+  border: 1px solid #000;
+  border-radius: 0.8rem;
+  background: #000;
+  padding: 0.55rem 1.25rem 0.55rem 1rem;
+  color: #fff;
+  text-decoration: none;
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease,
+    border-color 180ms ease;
+}
+
+a.store-badge:is(:hover, :focus-visible) {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px -14px rgb(0 0 0 / 55%);
+}
+
+a.store-badge:focus-visible {
+  outline: 2px solid #22d760;
+  outline-offset: 3px;
+}
+
+.store-badge-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
+  text-align: left;
+}
+
+.store-badge-caption {
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+
+.store-badge-name {
+  margin-top: 0.18rem;
+  font-size: 1.32rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.store-badge--soon {
+  cursor: default;
+  border-color: rgb(0 0 0 / 18%);
+  background: transparent;
+  color: #002d0e;
+}
+
+.store-badges--light .store-badge:not(.store-badge--soon) {
+  border-color: rgb(255 255 255 / 28%);
+}
+
+.store-badges--light .store-badge--soon {
+  border-color: rgb(255 255 255 / 30%);
+  color: #fff;
+}
+
+@media (max-width: 420px) {
+  .store-badges {
+    align-items: stretch;
+    gap: 0.6rem;
+  }
+
+  .store-badge {
+    min-width: 0;
+    flex: 1 1 9.5rem;
+    gap: 0.55rem;
+    padding-inline: 0.8rem;
+  }
+
+  .store-badge-name {
+    font-size: 1.15rem;
+  }
+
+  .store-badge-caption {
+    font-size: 0.62rem;
+    white-space: nowrap;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .store-badge {
+    transition: none;
+  }
+
+  a.store-badge:is(:hover, :focus-visible) {
+    transform: none;
+  }
+}

@@ -23,7 +23,7 @@ export const contactFields: ContactFieldConfig[] = [
   {
     key: "subject",
     label: "What do you need help with?",
-    placeholder: "Early access, privacy, or general support",
+    placeholder: "The app, privacy, or general support",
   },
   {
     key: "message",
@@ -51,6 +51,12 @@ export const contactRows = [
 ];
 
 export const contactSocialIcons = [
+  {
+    icon: "/assets/facebook.svg",
+    label: "Facebook",
+    color: "#1877F2",
+    href: "https://www.facebook.com/profile.php?id=61597247760312",
+  },
   {
     icon: "/assets/twitter.svg",
     label: "X",

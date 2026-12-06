@@ -110,7 +110,7 @@ const MobileMenu = ({
             onJoinClick();
           }}
         >
-          {audience === "enterprise" ? "Request Demo" : "Join Waitlist"}
+          {audience === "enterprise" ? "Request Demo" : "Get the App"}
           <ActionIcon size={18} aria-hidden="true" />
         </button>
         <p className="pt-7 text-center text-meta text-[#002d0e]/55">

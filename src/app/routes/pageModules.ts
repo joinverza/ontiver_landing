@@ -16,8 +16,8 @@ export const HowItWorksPage = lazy(
 export const IndividualUseCasesPage = lazy(
   () => import("../../features/individual/use-cases/pages/IndividualUseCasesPage"),
 );
-export const WaitlistPage = lazy(
-  () => import("../../features/individual/waitlist/pages/WaitlistPage"),
+export const DownloadPage = lazy(
+  () => import("../../features/individual/download/pages/DownloadPage"),
 );
 export const PlatformOverviewPage = lazy(
   () => import("../../features/enterprise/platform/pages/PlatformOverviewPage"),

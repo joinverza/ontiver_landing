@@ -16,7 +16,7 @@ const ContactPage = () => {
               <h1 className="mt-5 text-page-hero font-medium">{contactHeading}</h1>
             </div>
             <p className="page-hero-description mt-7 text-subtitle text-[#526058]">
-              Ask about early access, verification requests, your proof wallet, or how consent and
+              Ask about the app, verification requests, your proof wallet, or how consent and
               sharing work.
             </p>
             <div className="page-hero-actions">

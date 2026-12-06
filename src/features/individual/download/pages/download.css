@@ -1,0 +1,293 @@
+.download-hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(60rem 40rem at 85% 30%, rgb(34 215 96 / 16%), transparent 65%),
+    linear-gradient(180deg, #001f0a 0%, #002d0e 100%);
+  color: #fff;
+  padding-block: calc(var(--site-header-height) + clamp(2.5rem, 6vw, 7rem)) clamp(3.5rem, 7vw, 8rem);
+}
+
+.download-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(3rem, 6vw, 6rem);
+}
+
+.download-hero-copy {
+  max-width: 44rem;
+}
+
+.download-live {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  border: 1px solid rgb(255 255 255 / 18%);
+  border-radius: 999px;
+  background: rgb(255 255 255 / 6%);
+  padding: 0.4rem 0.9rem;
+  font-size: var(--text-meta);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #c7f5d4;
+}
+
+.download-live-dot {
+  position: relative;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 999px;
+  background: #22d760;
+}
+
+.download-live-dot::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: #22d760;
+  animation: download-pulse 1.8s ease-out infinite;
+}
+
+@keyframes download-pulse {
+  from {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  to {
+    transform: scale(2.8);
+    opacity: 0;
+  }
+}
+
+.download-title {
+  margin-top: 1.5rem;
+  font-size: clamp(2.6rem, 6vw, 6.2rem);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.045em;
+}
+
+.download-title-accent {
+  display: block;
+  color: #22d760;
+}
+
+.download-lead {
+  margin-top: 1.6rem;
+  max-width: 36rem;
+  font-size: var(--text-subtitle, 1.2rem);
+  line-height: 1.55;
+  color: rgb(255 255 255 / 78%);
+}
+
+.download-note {
+  margin-top: 1.4rem;
+  font-size: var(--text-meta);
+  color: rgb(255 255 255 / 62%);
+}
+
+.download-note a {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.download-hero-media {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 0;
+}
+
+.download-glow {
+  position: absolute;
+  width: min(34rem, 90%);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgb(34 215 96 / 38%), transparent 68%);
+  filter: blur(10px);
+}
+
+.download-phones {
+  position: relative;
+  display: block;
+  width: min(100%, 40rem);
+  height: auto;
+}
+
+.download-steps {
+  display: grid;
+  gap: 1rem;
+  margin-top: clamp(2rem, 4vw, 3.5rem);
+  padding: 0;
+  list-style: none;
+}
+
+.download-step {
+  border: 1px solid #dde6dc;
+  border-radius: 1.5rem;
+  background: var(--surface-raised);
+  padding: clamp(1.5rem, 2.4vw, 2.25rem);
+}
+
+.download-step-number {
+  display: inline-grid;
+  place-items: center;
+  width: 2.6rem;
+  height: 2.6rem;
+  margin-bottom: 1.4rem;
+  border-radius: 0.8rem;
+  background: #002d0e;
+  color: #22d760;
+  font-size: var(--text-meta);
+  font-weight: 700;
+}
+
+.download-split {
+  display: grid;
+  gap: 1rem;
+}
+
+.download-iphone {
+  border-radius: 1.75rem;
+  background:
+    radial-gradient(30rem 20rem at 100% 0%, rgb(34 215 96 / 18%), transparent 70%), #002d0e;
+  padding: clamp(1.75rem, 3.5vw, 3.5rem);
+  color: #fff;
+}
+
+.iphone-notify-form {
+  margin-top: 2rem;
+}
+
+.iphone-notify-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.iphone-notify-input {
+  flex: 1 1 15rem;
+  min-width: 0;
+  min-height: 3.25rem;
+  border: 1px solid rgb(255 255 255 / 26%);
+  border-radius: 0.75rem;
+  background: rgb(255 255 255 / 8%);
+  padding-inline: 1rem;
+  color: #fff;
+  font-size: var(--text-body);
+  outline: none;
+}
+
+.iphone-notify-input::placeholder {
+  color: rgb(255 255 255 / 50%);
+}
+
+.iphone-notify-input:focus {
+  border-color: #22d760;
+  box-shadow: 0 0 0 3px rgb(34 215 96 / 22%);
+}
+
+.iphone-notify-button {
+  flex: 0 0 auto;
+}
+
+.download-free {
+  border: 1px solid #dde6dc;
+  border-radius: 1.75rem;
+  background: var(--surface-raised);
+  padding: clamp(1.75rem, 3.5vw, 3.5rem);
+}
+
+.download-price-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1.5rem;
+  border-bottom: 1px solid #dde6dc;
+  padding-block: 1.5rem;
+}
+
+.download-price {
+  flex: none;
+  border-radius: 999px;
+  background: #22d760;
+  padding: 0.35rem 1rem;
+  font-size: var(--text-meta);
+  font-weight: 700;
+  color: #002d0e;
+}
+
+.download-price-link {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: var(--text-meta);
+  font-weight: 700;
+  color: var(--ink-accent);
+}
+
+.download-promises {
+  display: grid;
+  gap: 0.8rem;
+  margin-top: 1.6rem;
+  padding: 0;
+  list-style: none;
+}
+
+.download-promises li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  font-size: var(--text-body);
+  color: #2f3d34;
+}
+
+.download-promises svg {
+  flex: none;
+  margin-top: 0.25rem;
+  color: var(--ink-accent);
+}
+
+.download-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1.8rem;
+  font-weight: 600;
+  color: var(--ink-accent);
+}
+
+@media (min-width: 768px) {
+  .download-steps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .download-hero-grid {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  }
+
+  .download-hero-media {
+    min-height: 34rem;
+  }
+
+  .download-split {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .download-live-dot::after {
+    animation: none;
+  }
+}
+
+html[data-motion="paused"] .download-live-dot::after {
+  animation: none;
+}

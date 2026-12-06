@@ -75,8 +75,8 @@ const ResourcesPage = ({ audience = "individual" }: { audience?: Audience }) => 
             </h1>
             <p className="page-hero-description mt-6 text-subtitle text-[#526058]">
               {enterprise
-                ? "Explore source checks, review decisions, consent and reusable proof in Ontiver's planned workflows."
-                : "Learn about organization requests, evidence, consent choices and proof reuse before joining early access."}
+                ? "Explore source checks, review decisions, consent and reusable proof in Ontiver's workflows."
+                : "Learn about organization requests, evidence, consent choices and proof reuse in the Ontiver app."}
             </p>
             <div className="page-hero-actions">
               <a href="#resource-topics" className="button-primary">

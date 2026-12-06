@@ -8,7 +8,7 @@ const routes = JSON.parse(
   fs.readFileSync(path.join(root, "src/prerender/staticRoutes.json"), "utf8"),
 );
 const publishedPolicies = new Set(["/privacy", "/terms", "/cookies"]);
-routes.push({ path: "/pricing" });
+routes.push({ path: "/pricing" }, { path: "/waitlist" });
 
 for (const { path: route } of routes) {
   const file = path.join(root, "dist", route.slice(1), "index.html");

@@ -102,6 +102,11 @@ export const footerGroups = individualFooterGroups;
 
 export const footerIcons: FooterIcon[] = [
   {
+    icon: "/assets/facebook.svg",
+    alt: "Facebook",
+    href: "https://www.facebook.com/profile.php?id=61597247760312",
+  },
+  {
     icon: "/assets/twitter.svg",
     alt: "X",
     href: "https://x.com/Ontiverhq",

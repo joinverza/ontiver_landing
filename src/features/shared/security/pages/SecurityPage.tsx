@@ -154,10 +154,10 @@ const SecurityPage = ({ audience = "individual" }: { audience?: Audience }) => {
               ))}
             </div>
             <Link
-              to={isEnterprise ? "/enterprise/contact?request=security-documentation" : "/waitlist"}
+              to={isEnterprise ? "/enterprise/contact?request=security-documentation" : "/download"}
               className="mt-4 inline-flex items-center gap-3 text-body font-semibold text-accent"
             >
-              {isEnterprise ? "Request security documentation" : "Join the user waitlist"}
+              {isEnterprise ? "Request security documentation" : "Download the app"}
               <ActionIcon size={20} aria-hidden="true" />
             </Link>
           </div>

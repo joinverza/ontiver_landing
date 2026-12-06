@@ -2,6 +2,7 @@ import ActionIcon from "../ui/ActionIcon";
 import type { Audience } from "../../lib/audience";
 import { Link } from "react-router-dom";
 import "../ui/cta-band.css";
+import StoreBadges from "../ui/StoreBadges";
 import { PORTAL_SIGNUP_URL } from "../../../features/enterprise/pricing/data/pricing";
 
 const Join = ({ audience }: { audience: Audience }) => {
@@ -18,7 +19,7 @@ const Join = ({ audience }: { audience: Audience }) => {
           <p className="mt-5 max-w-[540px] text-body text-white/85">
             {enterprise
               ? "Scope the people, checks, reviewers and success measures for a focused pilot."
-              : "We're onboarding early users as partner workflows go live."}
+              : "Ontiver is free to download on Google Play. The iPhone app is coming soon."}
           </p>
           {enterprise ? (
             <div className="mt-8 flex flex-wrap gap-3">
@@ -35,10 +36,7 @@ const Join = ({ audience }: { audience: Audience }) => {
               </a>
             </div>
           ) : (
-            <Link to="/waitlist" className="button-primary button-on-dark mt-8">
-              Join the User Waitlist
-              <ActionIcon size={17} aria-hidden="true" />
-            </Link>
+            <StoreBadges tone="light" className="mt-8" />
           )}
         </div>
         <ol className="cta-band-details">

@@ -14,7 +14,7 @@ import {
   PlatformOverviewPage,
   EnterpriseUseCasesPage,
   ResourcesPage,
-  WaitlistPage,
+  DownloadPage,
   BlogArticlePage,
   BlogPage,
   ContactPage,
@@ -59,7 +59,9 @@ const App = () => {
             <Route path="/identity" element={<IndividualProductPage />} />
             <Route path="/how-it-works" element={<HowItWorksPage />} />
             <Route path="/use-cases" element={<IndividualUseCasesPage />} />
-            <Route path="/waitlist" element={<WaitlistPage />} />
+            <Route path="/download" element={<DownloadPage />} />
+            {/* Old early-access address: the app is out, so it shows the download page. */}
+            <Route path="/waitlist" element={<DownloadPage />} />
             <Route path="/resources" element={<ResourcesPage />} />
             <Route path="/enterprise/resources" element={<ResourcesPage audience="enterprise" />} />
             <Route path="/enterprise/platform" element={<PlatformOverviewPage />} />

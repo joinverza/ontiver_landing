@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { enterpriseNavLinks, individualNavLinks } from "../../data/navigation";
 import { getAudienceFromPath, getAudienceHome } from "../../lib/audience";
+import { DOWNLOAD_PATH } from "../../data/appStores";
 import AudienceToggle from "./AudienceToggle";
 import MobileMenu from "./MobileMenu";
 import DesktopNavigation from "./DesktopNavigation";
@@ -18,7 +19,7 @@ const Navbar = () => {
   const audience = getAudienceFromPath(pathname);
   const enterprise = audience === "enterprise";
   const navLinks = enterprise ? enterpriseNavLinks : individualNavLinks;
-  const primaryPath = enterprise ? "/enterprise/contact" : "/waitlist";
+  const primaryPath = enterprise ? "/enterprise/contact" : DOWNLOAD_PATH;
 
   if (mobileMenu.routeKey !== routeKey) setMobileMenu({ routeKey, open: false });
   const mobileMenuOpen = mobileMenu.routeKey === routeKey && mobileMenu.open;
@@ -58,7 +59,7 @@ const Navbar = () => {
             routeKey={routeKey}
           />
           <Link to={primaryPath} className="button-primary navbar-action hidden lgg:inline-flex">
-            {enterprise ? "Get a demo" : "Join Waitlist"}
+            {enterprise ? "Get a demo" : "Get the App"}
             <ActionIcon size={16} aria-hidden="true" />
           </Link>
           <button

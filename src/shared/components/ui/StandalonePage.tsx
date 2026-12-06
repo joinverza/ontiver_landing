@@ -61,7 +61,7 @@ const StandalonePage = ({
     primaryAction ??
     (audience === "enterprise"
       ? { label: "Get a Demo", to: "/enterprise/contact" }
-      : { label: "Join the Waitlist", to: "/waitlist" });
+      : { label: "Download Free", to: "/download" });
 
   return (
     <main id="main-content" tabIndex={-1} className="bg-surface text-[#002d0e]">

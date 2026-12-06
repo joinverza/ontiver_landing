@@ -67,7 +67,7 @@ const IndividualUseCasesPage = () => {
   ];
   return (
     <StandalonePage
-      eyebrow="Planned verification journeys"
+      eyebrow="Verification journeys"
       title={
         <>
           Different requests.
@@ -75,7 +75,7 @@ const IndividualUseCasesPage = () => {
           <span className="text-accent">One place to respond.</span>
         </>
       }
-      description="A job, loan or supplier application asks for different evidence. Ontiver is designed to help you complete each request and reuse approved claims where supported."
+      description="A job, loan or supplier application asks for different evidence. Ontiver helps you complete each request and reuse approved claims where supported."
       visual={
         <ContextPhoto
           image={editorialPhotos.individualUseCases}

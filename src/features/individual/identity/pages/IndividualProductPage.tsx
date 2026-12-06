@@ -51,7 +51,7 @@ const sharingDetails = [
 const IndividualProductPage = () => {
   return (
     <StandalonePage
-      eyebrow="Planned mobile experience"
+      eyebrow="The Ontiver app"
       title={
         <>
           Your identity.
@@ -69,7 +69,7 @@ const IndividualProductPage = () => {
           className="rounded-2xl"
         />
       }
-      primaryAction={{ label: "Join the Waitlist", to: "/waitlist" }}
+      primaryAction={{ label: "Download Free", to: "/download" }}
       secondaryAction={{ label: "See how it works", to: "/how-it-works" }}
       finalTitle="Stay in control of your next request."
       finalImage={imagery.individualHero}

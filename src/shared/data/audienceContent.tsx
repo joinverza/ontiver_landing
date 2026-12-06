@@ -235,7 +235,7 @@ export const individualSecurityFeatures: SecurityFeature[] = [
     description: "Review each request before a supported service receives trusted proof.",
     chips: ["Clear requests", "Approval", "History"],
     flow: ["Review", "Approve", "Share"],
-    primaryAction: { label: "Join waitlist", href: "/#join" },
+    primaryAction: { label: "Get the app", href: "/download" },
     secondaryAction: { label: "Read FAQ", href: "#faq" },
   },
   {
@@ -273,7 +273,7 @@ export const individualSecurityFeatures: SecurityFeature[] = [
       "Reduce repeated identity collection where a supported service can accept an existing proof.",
     chips: ["Portable proof", "Supported services", "Control"],
     flow: ["Verify", "Keep", "Reuse"],
-    primaryAction: { label: "Join waitlist", href: "/#join" },
+    primaryAction: { label: "Get the app", href: "/download" },
     secondaryAction: { label: "Contact", href: "/contact" },
   },
 ];

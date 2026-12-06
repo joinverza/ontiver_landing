@@ -43,7 +43,7 @@ const Solution = ({ audience }: { audience: Audience }) => {
         </div>
         <div data-scroll-reveal className="story-split-content py-10!">
           <div className="mb-5 flex items-center justify-between gap-3 text-meta text-[#526058]">
-            <span>{enterprise ? "Enterprise + user journey" : "Planned user app"}</span>
+            <span>{enterprise ? "Enterprise + user journey" : "The Ontiver app"}</span>
             <span>
               0{selectedStep + 1} / 0{steps.length}
             </span>

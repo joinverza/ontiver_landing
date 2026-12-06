@@ -41,7 +41,7 @@ const steps = [
 const HowItWorksPage = () => {
   return (
     <StandalonePage
-      eyebrow="The planned user journey"
+      eyebrow="How the app works"
       title={
         <>
           A request arrives.
@@ -49,7 +49,7 @@ const HowItWorksPage = () => {
           <span className="text-accent">You stay in control.</span>
         </>
       }
-      description="From an organization's invitation to approved proof, the mobile app is designed to keep your evidence, choices and request status together."
+      description="From an organization's invitation to approved proof, the mobile app keeps your evidence, choices and request status together."
       visual={
         <ContextPhoto
           image={imagery.individualHero}
@@ -57,7 +57,7 @@ const HowItWorksPage = () => {
           sizes="(min-width: 1024px) 47vw, 100vw"
         />
       }
-      primaryAction={{ label: "Take the First Step", to: "/waitlist" }}
+      primaryAction={{ label: "Download Free", to: "/download" }}
       secondaryAction={{ label: "Explore your identity", to: "/identity" }}
       finalTitle="Take the first step."
       finalImage={imagery.cityPortrait}
