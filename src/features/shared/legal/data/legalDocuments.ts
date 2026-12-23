@@ -11,7 +11,7 @@ export type LegalDocument = {
   sections: LegalSection[];
 };
 
-export const LEGAL_LAST_UPDATED = "29 November 2026";
+export const LEGAL_LAST_UPDATED = "23 December 2026";
 
 export const legalEntity = {
   name: "Qynara Technologies Limited",
@@ -104,7 +104,10 @@ export const legalDocuments: Record<string, LegalDocument> = {
         heading: "Biometric and other sensitive data",
         paragraphs: [
           "Face images, liveness video and face-comparison data are sensitive personal data. We process them only with your explicit consent and only to confirm that you are the person on the identity record or document or, if you agree to re-verification or to a face check an organisation you work with asks for, that you are still that person.",
-          "Liveness media is deleted within 6 hours and identity document images within 24 hours of the check. Unless you agree to re-verification, we keep the result of the check, not the biometric data itself.",
+          "Selfie checks in the Ontiver app: when you verify your NIN, BVN or another ID, our verification partner, Smile ID, takes a selfie and a few liveness photos and compares them with the photo on the official record or on your document. The photos go from your phone to Smile ID. Ontiver keeps the result of the check, not the photos.",
+          "Face tracking on iPhones and iPads with a TrueDepth camera: during the selfie step, Smile ID's software may use Apple's face tracking to read the position of your face and your expression, such as a smile, to confirm that a live person is taking the selfie. This is processed on your device, in memory, only while the selfie screen is open. No face map, depth data or expression data is stored, sent to Ontiver or Smile ID, or shared with anyone else, and it is never used for advertising or tracking. It is separate from Face ID, which Apple handles and we never see.",
+          "How long Smile ID keeps your photos: Smile ID keeps selfie and liveness photos for no longer than 5 years from the check, or longer only where the law, an investigation or a legal claim requires it, as set out in its data retention policy at smile.id/data-retention-policy. Deleting your Ontiver account does not by itself delete the photos Smile ID holds. To have them deleted, email us at the privacy address above and we will pass your request to Smile ID, or write to Smile ID at dpo@usesmileid.com.",
+          "On Ontiver's own servers, liveness media is deleted within 6 hours and identity document images within 24 hours of the check. Unless you agree to re-verification, we keep the result of the check, not the biometric data itself.",
           "If you agree to re-verification, we keep your 3D face template and its audit images on our private face-check server, so organisations you connect to can ask you to confirm it's still you. We keep them until you withdraw consent or delete your account. Organisations never receive them; they receive only the result. If you don't agree, face-comparison templates are deleted within 24 hours of the check.",
           "If you agree to re-verification, we also keep protected hashes of the details you verified, so an ID scan can be compared with them. The photo of your ID and the details read from it are deleted after the comparison.",
           "Face checks for work: an organisation you work with, such as a delivery or ride platform, can ask you to confirm it's still you, for example at the start of a shift, so nobody else can work under your account. You take a selfie with a short liveness capture, either on a page Ontiver hosts (where you agree to each check) or in the organisation's own app (where the organisation must tell you and get your agreement first). The selfie is compared with the reference selfie kept by our verification partner, Smile ID, from your own identity verification. Ontiver does not keep the selfie or the liveness capture; the organisation receives only the result. You are told in the Ontiver app after every check, so you can report one you didn't take. If several checks in a row don't match, the organisation can pause your work pass until it confirms who you are in person. The organisation must offer you another way to prove who you are, and remains responsible for any decision it makes based on a check.",
@@ -128,7 +131,7 @@ export const legalDocuments: Record<string, LegalDocument> = {
           "The business that asked you to verify, which receives the results of the checks it requested.",
           "An organisation you work with that asks for a face check, which receives only the result (matched or not), never your selfie.",
           "A customer of an organisation you work with, while you do a job for them: if the organisation creates a trust card for a delivery, trip or visit, the customer who opens it sees your first name, your role, that you are verified, and whether you passed a face check that day. Never your surname, photo, phone number or identity numbers. The card stops working when it expires or the organisation withdraws it.",
-          "Identity and screening providers: Smile ID, and authorised sources of government and bank identity records such as NIN and BVN records.",
+          "Identity and screening providers: Smile ID, which takes and checks your selfie, liveness and ID photos, and authorised sources of government and bank identity records such as NIN and BVN records.",
           "Communication providers: Resend for email and Sendexa for SMS and WhatsApp verification codes.",
           "NIPOST, for postcode lookups. We send only the postcode or coordinates, never your name.",
           "Paystack for payments, and Mono for bank account data you choose to connect.",
@@ -151,7 +154,9 @@ export const legalDocuments: Record<string, LegalDocument> = {
           "We keep personal data only as long as we need it for the purpose it was collected for, or as the law requires:",
         ],
         bullets: [
-          "Liveness media: up to 6 hours. Identity document images and face-comparison templates: up to 24 hours.",
+          "On Ontiver's servers, liveness media: up to 6 hours. Identity document images and face-comparison templates: up to 24 hours.",
+          "Selfie, liveness and ID photos held by Smile ID: no longer than 5 years from the check, or longer only where the law, an investigation or a legal claim requires it.",
+          "Face tracking data from the TrueDepth camera: not kept. It is cleared from the device's memory when the selfie screen closes.",
           "If you agree to re-verification, your 3D face template, its audit images and protected hashes of your verified details: until you withdraw consent or delete your account.",
           "Details you type for a request from an organisation: encrypted, and deleted from Ontiver up to 30 days after you share them. The organisation keeps its copy under its own privacy policy.",
           "Details you choose to save for later requests: encrypted, until you remove them in Settings or delete your account.",
