@@ -11,7 +11,7 @@ export type LegalDocument = {
   sections: LegalSection[];
 };
 
-export const LEGAL_LAST_UPDATED = "23 December 2026";
+export const LEGAL_LAST_UPDATED = "24 December 2026";
 
 export const legalEntity = {
   name: "Qynara Technologies Limited",
@@ -89,6 +89,22 @@ export const legalDocuments: Record<string, LegalDocument> = {
         ],
       },
       {
+        heading: "Living in, working at or visiting an estate that uses Ontiver",
+        paragraphs: [
+          "Some gated estates use Ontiver Estates and the Ontiver Gate app to decide who comes through their gates. The estate's management decides why and how this is done, so it is the data controller for the estate's gate records and we act as its data processor. The estate must have a lawful reason for keeping these records, usually its legitimate interest in keeping residents and property safe. We are the data controller for your own Ontiver account and identity check, as described in the rest of this policy.",
+          `To see, correct, delete or object to a gate record or a registration, contact the estate's management or email ${legalEntity.privacyEmail}. You don't need an Ontiver account to do this.`,
+        ],
+        bullets: [
+          "Residents: the estate sees your name, part of your email address, your home, whether you are approved, and when you joined. It never sees your NIN, BVN, identity document or selfie.",
+          "Household staff, drivers, tenants and others a resident registers: the resident gives us your name, phone number and role, and you get a link, from the resident or by text, so you can accept or decline. The estate and the resident see your name, phone number, role and home, and whether the estate's check of you is complete.",
+          "Guards: the estate gives us your name, a PIN, which we store only in scrambled form, and your phone number if it adds one. If you are asked to verify your identity, the estate sees the result, never your NIN, BVN, identity document or selfie. We also record when you come on and go off duty, and at which gate.",
+          "Visitors: a resident can give us your name when they make you a visitor code. If you arrive without a code or pass, the guard can write in your name. You don't need an Ontiver account.",
+          "At the gate: the guard's phone records who came in or went out, the gate, the time, the guard on duty, and whether entry was allowed. The camera is used only to read the code on a pass, and the app doesn't keep pictures.",
+          "On guards' phones: each phone keeps an encrypted list of the names, roles and homes allowed through that gate, so it works without a signal. The estate can remove a phone at any time, and the app wipes the list if it hasn't been updated for 7 days.",
+          "Who else sees gate records: residents see arrivals and departures of their own visitors and the people they registered, for the last 14 days, and get a notification when one of them arrives. Authorised Ontiver staff can see an estate's records to support it and keep it safe, and changes they make are logged. We never sell gate records or use them for advertising.",
+        ],
+      },
+      {
         heading: "Why we use information and our legal bases",
         paragraphs: [
           "We process personal data only where the Nigeria Data Protection Act 2023 allows it:",
@@ -133,12 +149,13 @@ export const legalDocuments: Record<string, LegalDocument> = {
           "A customer of an organisation you work with, while you do a job for them: if the organisation creates a trust card for a delivery, trip or visit, the customer who opens it sees your first name, your role, that you are verified, and whether you passed a face check that day. Never your surname, photo, phone number or identity numbers. The card stops working when it expires or the organisation withdraws it.",
           "Identity and screening providers: Smile ID, which takes and checks your selfie, liveness and ID photos, and authorised sources of government and bank identity records such as NIN and BVN records.",
           "Communication providers: Resend for email and Sendexa for SMS and WhatsApp verification codes.",
+          "The management of an estate you live in, work at or visit, if it uses Ontiver Estates, and the guards at its gates, who see only what is described in the section on estates above.",
           "NIPOST, for postcode lookups. We send only the postcode or coordinates, never your name.",
           "Paystack for payments, and Mono for bank account data you choose to connect.",
           "Infrastructure providers: Render (application hosting and databases), Cloudflare (encrypted file storage), Google Cloud (encryption key management) and Sentry (error monitoring, configured not to collect personal data).",
           "OpenAI, only for AI features a business has switched on, and only with personal identifiers replaced by tokens.",
           "Google and Apple, if you use them to sign in.",
-          "Expo, Apple and Google, to deliver notifications to the Ontiver app. A notification can say which business asked for your details, but never contains identity numbers or documents.",
+          "Expo, Apple and Google, to deliver notifications to the Ontiver app. A notification can say which business asked for your details, or who arrived at your estate's gate, but never contains identity numbers or documents.",
           "Professional advisers, auditors, insurers, and regulators or law enforcement where the law requires it, and a buyer or successor if our business is reorganised or sold, under equivalent protections.",
         ],
       },
@@ -168,6 +185,8 @@ export const legalDocuments: Record<string, LegalDocument> = {
           "Audit records of verifications, approvals and sharing: 7 years, to meet anti-money laundering and dispute-resolution requirements.",
           "Face check results (whether it matched, when, the occasion and the organisation's reference, never the selfie): 12 months. Face check links and trust cards: 90 days. A pause on your work pass is kept while it is in force, and for 12 months after it is lifted.",
           "Sign-in approval records (the website, the browser's type and its approximate location): 90 days, so we can look into a sign-in you report. The audit record that a sign-in happened is kept with the audit records above.",
+          "Estate gate records: visitors' names, 90 days after the visit; gate entries and guards' duty times, 12 months.",
+          "Estate registrations (residents, household staff and guards): while the estate uses Ontiver Estates, or until you ask for yours to be deleted. When you delete your Ontiver account, your name and phone number are removed from every home and guard list. Your name stays in past gate entries until those entries are deleted.",
           "Badges, lesson answers, invite records and points: while your account is open. When you delete your account they are deleted; if you invited someone or were invited, the other person keeps their points, and your name is removed from their list.",
           "Invite fingerprints (a keyed fingerprint of a NIN or BVN, never the number): deleted 30 days after each invite programme ends. If you delete your account while a programme is running, we keep your fingerprint until then with nothing that links it to you or your account, so it can only stop the same identity being counted twice in that programme. It is never kept for more than 24 months, and after it is deleted you can rejoin and take part in a later programme.",
           "Account details: while your account is open. After a deletion request is processed, we delete or anonymise them, except records we must keep for the periods above.",
