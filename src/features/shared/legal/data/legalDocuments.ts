@@ -148,7 +148,7 @@ export const legalDocuments: Record<string, LegalDocument> = {
           "An organisation you work with that asks for a face check, which receives only the result (matched or not), never your selfie.",
           "A customer of an organisation you work with, while you do a job for them: if the organisation creates a trust card for a delivery, trip or visit, the customer who opens it sees your first name, your role, that you are verified, and whether you passed a face check that day. Never your surname, photo, phone number or identity numbers. The card stops working when it expires or the organisation withdraws it.",
           "Identity and screening providers: Smile ID, which takes and checks your selfie, liveness and ID photos, and authorised sources of government and bank identity records such as NIN and BVN records.",
-          "Communication providers: Resend for email and Sendexa for SMS and WhatsApp verification codes.",
+          "Communication providers: Resend for email, Sendexa for text messages (SMS), and Meta, which runs WhatsApp, for codes sent by WhatsApp. They receive your phone number or email address and the message itself, including the code.",
           "The management of an estate you live in, work at or visit, if it uses Ontiver Estates, and the guards at its gates, who see only what is described in the section on estates above.",
           "NIPOST, for postcode lookups. We send only the postcode or coordinates, never your name.",
           "Paystack for payments, and Mono for bank account data you choose to connect.",
