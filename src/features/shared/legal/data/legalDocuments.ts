@@ -11,7 +11,7 @@ export type LegalDocument = {
   sections: LegalSection[];
 };
 
-export const LEGAL_LAST_UPDATED = "24 December 2026";
+export const LEGAL_LAST_UPDATED = "28 December 2026";
 
 export const legalEntity = {
   name: "Qynara Technologies Limited",
