@@ -60,6 +60,12 @@ export const legalDocuments: Record<string, LegalDocument> = {
           "Sign-in with Google or Apple: the account identifier, name and email those providers share with your permission.",
           "Progress in the app: your setup steps, badges, privacy check-ups, and your answers to the scam-awareness lessons, including which red flags you found. These are private to you.",
           "Invites: the invite programme runs for limited periods that we announce in the app, and invites only count while one is running. If you join with someone's invite code, the fact that they invited you and whether your NIN or BVN check is done. If you switch on your own invite code, the people who joined with it, your points and rank, any trophies, and how you chose to appear on the leaderboard (first name and initial, a nickname, or hidden, with or without your profile photo). So that one person can only count once in a programme, we keep a keyed fingerprint of the NIN or BVN of people who verify while it runs, never the number itself.",
+          "Username: if you choose one, the username, when you chose it, and whether people can find you by it. There is no search or list of usernames: someone has to type yours exactly.",
+          "Family by username: if you ask to add someone to your family, or they ask to add you, who asked, the relationship chosen, and whether and when it was approved.",
+          "Family profiles: if you add a child or another person you care for, their name, date of birth and relationship to you, as you type them. We keep these encrypted. We also record when you show a guardian card and how many times it was checked, not who checked it.",
+          "Document reminders: the type, expiry date and last four characters of documents you add to your vault, so we can remind you to renew them. We don't keep the full number or a picture.",
+          "Photos on your ID card, work pass and family profiles: these stay encrypted on your phone. When you show a card or pass, your phone locks the photo and we pass the locked copy to the person who scans your code. The key is inside the code, so we can't open the photo.",
+          "Scanning a document to fill in its details: your phone reads the picture itself. The picture is not sent to us, and the app deletes it straight after.",
         ],
       },
       {
@@ -110,7 +116,7 @@ export const legalDocuments: Record<string, LegalDocument> = {
           "We process personal data only where the Nigeria Data Protection Act 2023 allows it:",
         ],
         bullets: [
-          "To provide the service you or a business asked for, such as creating your account, running verification checks, issuing proofs and sharing them when you approve, and running the invite programme and leaderboard if you take part (performance of a contract).",
+          "To provide the service you or a business asked for, such as creating your account, running verification checks, issuing proofs and sharing them when you approve, running the invite programme and leaderboard if you take part, and connecting you with family and organisations by username when you ask for it (performance of a contract).",
           "To verify identity using biometric data, to share your proofs with others, and to send marketing emails and newsletters (your consent, which you can withdraw at any time: every marketing email and newsletter has a one-click unsubscribe link, and you can switch marketing off in the app's notification settings).",
           "To keep records required by anti-money laundering, counter-terrorist financing and tax law, and to respond to lawful requests from authorities (legal obligation).",
           "To secure our services, prevent fraud and misuse, fix errors and improve Ontiver, in ways you would reasonably expect and that do not override your rights (legitimate interests). This includes keeping the invite fingerprint described below after an account is deleted during an invite programme, so the same person can't be counted twice; you can object by emailing us.",
@@ -143,7 +149,10 @@ export const legalDocuments: Record<string, LegalDocument> = {
         ],
         bullets: [
           "Businesses you choose to share a proof with, and only the fields you approve, for the purpose and period shown when you approve.",
-          "Other Ontiver users, only for invites: if you switch on your invite code and choose to appear, the leaderboard shows your chosen name, your profile photo if you allow it, your points and rank. The person who invited you sees your first name and initial and whether you have finished verifying, never your identity numbers or documents. Nobody sees who you invited.",
+          "Other Ontiver users, for invites: if you switch on your invite code and choose to appear, the leaderboard shows your chosen name, or your username if you prefer, your profile photo if you allow it, your points and rank. The person who invited you sees your first name and initial and whether you have finished verifying, never your identity numbers or documents. Nobody sees who you invited.",
+          "Other Ontiver users, by username: someone who types your exact username sees your first name and initial, unless you switch this off. If they ask to add you to their family, you see their name, username, photo and whether we have verified them, and you decide. If you approve, each of you sees the same details about the other, and nothing else.",
+          "Organisations that ask for your details by username: they learn nothing about you from the username. They receive only what you approve.",
+          "People you show an ID card, work pass or guardian card: they see what is on it, including your photo if you added one. A guardian card shows your verified name and the first name, age and relationship of the person you care for.",
           "The business that asked you to verify, which receives the results of the checks it requested.",
           "An organisation you work with that asks for a face check, which receives only the result (matched or not), never your selfie.",
           "A customer of an organisation you work with, while you do a job for them: if the organisation creates a trust card for a delivery, trip or visit, the customer who opens it sees your first name, your role, that you are verified, and whether you passed a face check that day. Never your surname, photo, phone number or identity numbers. The card stops working when it expires or the organisation withdraws it.",
@@ -188,6 +197,10 @@ export const legalDocuments: Record<string, LegalDocument> = {
           "Estate gate records: visitors' names, 90 days after the visit; gate entries and guards' duty times, 12 months.",
           "Estate registrations (residents, household staff and guards): while the estate uses Ontiver Estates, or until you ask for yours to be deleted. When you delete your Ontiver account, your name and phone number are removed from every home and guard list. Your name stays in past gate entries until those entries are deleted.",
           "Badges, lesson answers, invite records and points: while your account is open. When you delete your account they are deleted; if you invited someone or were invited, the other person keeps their points, and your name is removed from their list.",
+          "Usernames: while you use yours. If you change it, remove it or delete your account, nobody else can take the old one for 90 days, so no one can pass themselves off as you. After an account is deleted, nothing in our records links the name to you.",
+          "Family requests by username: a request nobody answers closes after 14 days. Declined, closed and ended ones are deleted after a year, except a block, which stays until you lift it. All of them are deleted when either person deletes their account.",
+          "Family profiles and document reminders: until you remove them or delete your account.",
+          "Locked photos passed to someone who scans your code: until the code stops working. We can't open them.",
           "Invite fingerprints (a keyed fingerprint of a NIN or BVN, never the number): deleted 30 days after each invite programme ends. If you delete your account while a programme is running, we keep your fingerprint until then with nothing that links it to you or your account, so it can only stop the same identity being counted twice in that programme. It is never kept for more than 24 months, and after it is deleted you can rejoin and take part in a later programme.",
           "Account details: while your account is open. After a deletion request is processed, we delete or anonymise them, except records we must keep for the periods above.",
           "Support messages: for as long as needed to resolve your request and keep a record of how it was handled.",
@@ -223,7 +236,9 @@ export const legalDocuments: Record<string, LegalDocument> = {
       {
         heading: "Children",
         paragraphs: [
-          "Ontiver accounts are for people aged 18 and over. We do not knowingly collect personal data from children. If you believe a child has given us personal data, contact us and we will delete it.",
+          "Ontiver accounts are for people aged 18 and over, and we do not knowingly collect personal data directly from children.",
+          "A parent or guardian can add a child to their own account, to keep track of the child's documents and to show a guardian card, for example at a school. Only add a child if you are their parent or legal guardian: by adding them, you give consent on their behalf. We use the details only for these features, never for advertising, and you can remove them at any time.",
+          "If you believe a child has given us personal data, or that someone added a child they are not responsible for, contact us and we will delete it.",
         ],
       },
       {
