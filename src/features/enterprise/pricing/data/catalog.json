@@ -50,8 +50,8 @@
       "annualMonthly": 119,
       "requiresContact": false,
       "recommended": false,
-      "includedVerifications": 400,
-      "overagePerVerification": 0.35,
+      "includedVerifications": 150,
+      "overagePerVerification": 0.75,
       "apiRequests": 5000,
       "amlScreens": 0,
       "amlScreenOverage": null,
@@ -76,8 +76,8 @@
       ],
       "cta": "Start with Launch",
       "highlights": [
-        "400 verifications included each month",
-        "$0.35 per additional verification",
+        "150 verifications included each month",
+        "$0.75 per additional verification",
         "Production API keys and live checks",
         "Workflows, webhooks and request logs",
         "Optional AML add-ons"
@@ -92,11 +92,11 @@
       "annualMonthly": 319,
       "requiresContact": false,
       "recommended": true,
-      "includedVerifications": 1000,
-      "overagePerVerification": 0.32,
+      "includedVerifications": 400,
+      "overagePerVerification": 0.7,
       "apiRequests": 50000,
       "amlScreens": 250,
-      "amlScreenOverage": 0.35,
+      "amlScreenOverage": 0.5,
       "monitoringProfiles": 0,
       "monitoringOverage": null,
       "teamSeats": 10,
@@ -118,8 +118,8 @@
       "addons": [],
       "cta": "Choose Growth",
       "highlights": [
-        "1,000 verifications included each month",
-        "$0.32 per additional verification",
+        "400 verifications included each month",
+        "$0.70 per additional verification",
         "250 AML screens included",
         "Risk policies and duplicate-identity signals",
         "Reusable proofs and customer registry"
@@ -134,11 +134,11 @@
       "annualMonthly": 719,
       "requiresContact": false,
       "recommended": false,
-      "includedVerifications": 2500,
-      "overagePerVerification": 0.3,
+      "includedVerifications": 1000,
+      "overagePerVerification": 0.65,
       "apiRequests": 100000,
       "amlScreens": 500,
-      "amlScreenOverage": 0.35,
+      "amlScreenOverage": 0.5,
       "monitoringProfiles": 1000,
       "monitoringOverage": 0.05,
       "teamSeats": 25,
@@ -163,8 +163,8 @@
       "addons": [],
       "cta": "Choose Compliance",
       "highlights": [
-        "2,500 verifications included each month",
-        "$0.30 per additional verification",
+        "1,000 verifications included each month",
+        "$0.65 per additional verification",
         "500 AML screens and 1,000 monitored profiles",
         "Compliance reports and signed audit exports",
         "Dual control for keys, webhooks and data access"
@@ -292,18 +292,18 @@
       "monthly": 99,
       "summary": "Sanctions, PEP and adverse media screening with 250 screens included.",
       "includedScreens": 250,
-      "screenOverage": 0.35,
+      "screenOverage": 0.5,
       "availableOn": [
         "launch"
       ],
       "prices": {
         "USD": {
           "monthly": 99,
-          "screenOverage": 0.35
+          "screenOverage": 0.5
         },
         "NGN": {
           "monthly": 132000,
-          "screenOverage": 465
+          "screenOverage": 665
         }
       }
     },
@@ -313,7 +313,7 @@
       "monthly": 299,
       "summary": "Screening plus ongoing monitoring: 1,000 screens and 1,000 monitored profiles.",
       "includedScreens": 1000,
-      "screenOverage": 0.35,
+      "screenOverage": 0.5,
       "includedProfiles": 1000,
       "profileOverage": 0.05,
       "availableOn": [
@@ -322,12 +322,12 @@
       "prices": {
         "USD": {
           "monthly": 299,
-          "screenOverage": 0.35,
+          "screenOverage": 0.5,
           "profileOverage": 0.05
         },
         "NGN": {
           "monthly": 398000,
-          "screenOverage": 465,
+          "screenOverage": 665,
           "profileOverage": 66
         }
       }
@@ -405,14 +405,14 @@
       "launch": {
         "monthly": 149,
         "annualMonthly": 119,
-        "overage": 0.35,
+        "overage": 0.75,
         "amlScreenOverage": null,
         "monitoringOverage": null,
         "request": 0.3,
         "faceCheck": 0.08,
         "highlights": [
-          "400 verifications included each month",
-          "$0.35 per additional verification",
+          "150 verifications included each month",
+          "$0.75 per additional verification",
           "Production API keys and live checks",
           "Workflows, webhooks and request logs",
           "Optional AML add-ons"
@@ -421,14 +421,14 @@
       "growth": {
         "monthly": 399,
         "annualMonthly": 319,
-        "overage": 0.32,
-        "amlScreenOverage": 0.35,
+        "overage": 0.7,
+        "amlScreenOverage": 0.5,
         "monitoringOverage": null,
         "request": 0.25,
         "faceCheck": 0.08,
         "highlights": [
-          "1,000 verifications included each month",
-          "$0.32 per additional verification",
+          "400 verifications included each month",
+          "$0.70 per additional verification",
           "250 AML screens included",
           "Risk policies and duplicate-identity signals",
           "Reusable proofs and customer registry"
@@ -437,14 +437,14 @@
       "compliance": {
         "monthly": 899,
         "annualMonthly": 719,
-        "overage": 0.3,
-        "amlScreenOverage": 0.35,
+        "overage": 0.65,
+        "amlScreenOverage": 0.5,
         "monitoringOverage": 0.05,
         "request": 0.2,
         "faceCheck": 0.08,
         "highlights": [
-          "2,500 verifications included each month",
-          "$0.30 per additional verification",
+          "1,000 verifications included each month",
+          "$0.65 per additional verification",
           "500 AML screens and 1,000 monitored profiles",
           "Compliance reports and signed audit exports",
           "Dual control for keys, webhooks and data access"
@@ -487,14 +487,14 @@
       "launch": {
         "monthly": 198000,
         "annualMonthly": 158000,
-        "overage": 465,
+        "overage": 997,
         "amlScreenOverage": null,
         "monitoringOverage": null,
         "request": 399,
         "faceCheck": 106,
         "highlights": [
-          "400 verifications included each month",
-          "₦465 per additional verification",
+          "150 verifications included each month",
+          "₦997 per additional verification",
           "Production API keys and live checks",
           "Workflows, webhooks and request logs",
           "Optional AML add-ons"
@@ -503,14 +503,14 @@
       "growth": {
         "monthly": 530000,
         "annualMonthly": 424000,
-        "overage": 425,
-        "amlScreenOverage": 465,
+        "overage": 931,
+        "amlScreenOverage": 665,
         "monitoringOverage": null,
         "request": 332,
         "faceCheck": 106,
         "highlights": [
-          "1,000 verifications included each month",
-          "₦425 per additional verification",
+          "400 verifications included each month",
+          "₦931 per additional verification",
           "250 AML screens included",
           "Risk policies and duplicate-identity signals",
           "Reusable proofs and customer registry"
@@ -519,14 +519,14 @@
       "compliance": {
         "monthly": 1195000,
         "annualMonthly": 956000,
-        "overage": 399,
-        "amlScreenOverage": 465,
+        "overage": 864,
+        "amlScreenOverage": 665,
         "monitoringOverage": 66,
         "request": 266,
         "faceCheck": 106,
         "highlights": [
-          "2,500 verifications included each month",
-          "₦399 per additional verification",
+          "1,000 verifications included each month",
+          "₦864 per additional verification",
           "500 AML screens and 1,000 monitored profiles",
           "Compliance reports and signed audit exports",
           "Dual control for keys, webhooks and data access"
