@@ -55,9 +55,9 @@ const DownloadPage = () => (
           <img
             className="download-phones"
             src="/assets/app/ontiver-app-phones.webp"
-            alt="The Ontiver app home screen on two phones, in light and dark mode"
+            alt="The Ontiver app on two phones: choosing which details to share with a bank, and the home screen"
             width={1200}
-            height={1019}
+            height={1291}
             fetchPriority="high"
             decoding="async"
           />
