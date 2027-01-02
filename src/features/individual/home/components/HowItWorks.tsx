@@ -16,8 +16,8 @@ import "./individual-home-sections.css";
 const steps = [
   {
     icon: ScanFace,
-    title: "Verify once",
-    description: "Confirm who you are in the Ontiver app with your NIN or BVN and a quick selfie.",
+    title: "Prove it once",
+    description: "Create your Ontiver ID in the app with a quick selfie, checked against your official record.",
     image: { ...editorialPhotos.identity, objectPosition: "35% 15%" },
   },
   {

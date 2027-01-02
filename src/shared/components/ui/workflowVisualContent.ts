@@ -62,7 +62,7 @@ export const workflowVisualContent: Record<WorkflowVisualVariant, VisualContent>
     label: "Connected sources",
     description: "Choose the sources this request needs, with access scoped to the purpose.",
     image: editorialPhotos.identitySources,
-    items: ["NIN / BVN where appropriate", "Phone", "Documents", "Institutions and referees"],
+    items: ["Official records", "Phone", "Documents", "Institutions and referees"],
   },
   checks: {
     title: "Selected checks. Clear results.",
