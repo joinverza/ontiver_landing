@@ -12,8 +12,8 @@ const steps = [
     copy: "Get Ontiver free from Google Play. The iPhone version is coming soon.",
   },
   {
-    title: "Verify once",
-    copy: "Confirm who you are with your NIN or BVN and a quick selfie. Your proof stays in your own vault.",
+    title: "Create your Ontiver ID",
+    copy: "Prove who you are once, with a quick selfie checked against your official record. NIN and BVN work today.",
   },
   {
     title: "Approve every request",
@@ -41,8 +41,8 @@ const DownloadPage = () => (
             <span className="download-title-accent">Free to download.</span>
           </h1>
           <p className="download-lead">
-            Verify once with your NIN or BVN, keep your proof in one private vault, and approve
-            every request before anything is shared.
+            Prove who you are once. Use it again wherever you agree. You approve every request before
+            anything is shared.
           </p>
           <StoreBadges tone="light" className="mt-9" />
           <p className="download-note">
@@ -55,9 +55,9 @@ const DownloadPage = () => (
           <img
             className="download-phones"
             src="/assets/app/ontiver-app-phones.webp"
-            alt="The Ontiver app home screen on two phones, in light and dark mode"
+            alt="The Ontiver app on two phones: choosing which details to share with a bank, and the home screen"
             width={1200}
-            height={1019}
+            height={1291}
             fetchPriority="high"
             decoding="async"
           />

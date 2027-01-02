@@ -135,7 +135,7 @@ export const EnterpriseInquiryFields = ({ values, update }: EnterpriseInquiryFie
         required
         minLength={10}
         className={textareaClass}
-        placeholder="For example: borrower onboarding with identity, phone, NIN/BVN where appropriate, consent, and lender review."
+        placeholder="For example: borrower onboarding with reusable identity, phone, consent, and lender review."
         value={values.useCase}
         onChange={(event) => update("useCase", event.target.value)}
       />

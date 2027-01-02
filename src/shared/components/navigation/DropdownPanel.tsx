@@ -13,7 +13,7 @@ import type { Audience } from "../../lib/audience";
 import DropdownPhoto from "./DropdownPhoto";
 
 const platformDescriptions: Record<string, string> = {
-  "/enterprise/platform/identity-sources": "NIN/BVN, documents, and trusted confirmations.",
+  "/enterprise/platform/identity-sources": "Official records, documents, and trusted confirmations.",
   "/enterprise/platform/verification-engine": "Identity, document, face, and credential checks.",
   "/enterprise/platform/workflow-engine": "Ordered checks, retries, approvals, and expiry.",
   "/enterprise/platform/intelligence": "OCR, inconsistencies, and duplicate signals.",

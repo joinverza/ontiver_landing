@@ -149,7 +149,7 @@ export function getSeoMeta(pathname: string): SeoMeta {
     "/download": {
       title: "Download the Ontiver App, Free | Ontiver",
       description:
-        "Ontiver is free to download on Google Play, with iPhone coming soon. Verify once with your NIN or BVN, keep your proof in your own vault, and approve every share.",
+        "Ontiver is free to download on Google Play, with iPhone coming soon. Prove who you are once, use it again wherever you agree, and approve every share.",
       image: DEFAULT_IMAGE,
       type: "website",
     },

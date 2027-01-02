@@ -6,7 +6,7 @@ import { Link } from "react-router-dom";
 const facts = [
   {
     title: "What the app does",
-    body: "Ontiver is a free identity wallet for iOS and Android. You verify your NIN, BVN or address once, keep the proof on your phone, and approve each time a bank or business asks to see it.",
+    body: "Ontiver is a free identity wallet for iOS and Android. You prove who you are once, confirmed against an official record such as your NIN or BVN, then use it again and approve each time a bank or business asks to see it.",
   },
   {
     title: "Signing in with Google",

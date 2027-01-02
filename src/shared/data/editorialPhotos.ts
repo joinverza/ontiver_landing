@@ -73,9 +73,9 @@ export const editorialPhotos = {
     height: 1068,
   },
   pricing: {
-    src: "/assets/photos/contextual/pricing-33175651.webp",
-    alt: "Hands checking figures on documents with a calculator and pen",
-    objectPosition: "50% 50%",
+    src: "/assets/photos/contextual/compliance-5934200.webp",
+    alt: "A businesswoman working through figures at her desk beside a laptop",
+    objectPosition: "50% 45%",
     width: 1600,
     height: 1067,
   },
@@ -381,11 +381,11 @@ export const editorialPhotos = {
     height: 1067,
   },
   intelligence: {
-    src: "/assets/photos/contextual/intelligence-33175656.webp",
-    alt: "A person reviewing charts on a computer beside printed reports",
+    src: "/assets/photos/contextual/blogMarketplace-7857526.webp",
+    alt: "A person reviewing charts on a laptop at a wooden desk",
     objectPosition: "50% 50%",
     width: 1600,
-    height: 1067,
+    height: 1068,
   },
   consent: {
     src: "/assets/photos/contextual/consent-29377236.webp",

@@ -34,17 +34,17 @@ export const platformLayers: PlatformLayer[] = [
     id: "identity-sources",
     title: "Identity sources",
     description:
-      "Connect to trusted sources: NIN, BVN, phone, documents, biometrics, licenses, institutions, employers, referees.",
+      "The sources of truth behind a reusable identity: official records, phone, documents, biometrics, licenses, institutions, employers, referees.",
     icon: Fingerprint,
     headline: "Connect to the sources that matter.",
     overview: "The identity, contact, and institutional sources Ontiver can check against.",
     visualVariant: "sources",
     visualTitle: "Evidence for a verification request",
-    visualClaims: ["NIN / BVN", "Phone", "Documents & licenses", "Employers & referees"],
+    visualClaims: ["Official records", "Phone", "Documents & licenses", "Employers & referees"],
     capabilities: [
       {
-        title: "NIN/BVN",
-        description: "Select NIN or BVN sources for the required identity checks.",
+        title: "Official records",
+        description: "Confirm who a person is against the national record. NIN and BVN work today.",
       },
       {
         title: "Phone",
@@ -82,7 +82,7 @@ export const platformLayers: PlatformLayer[] = [
       },
     ],
     boundary:
-      "NIN/BVN are the initial focus. Additional sources are scoped by pilot, provider access, and market requirements.",
+      "Identities are confirmed by NIN and BVN today. Passport, driver's licence and voter's card are coming. Other sources are scoped by pilot, provider access, and market requirements.",
     relatedIds: [
       "verification-engine",
       "workflow-engine",

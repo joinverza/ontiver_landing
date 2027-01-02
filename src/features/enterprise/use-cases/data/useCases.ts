@@ -79,10 +79,10 @@ const industryTemplates: IndustryTemplate[] = [
     tagline: "Verify borrowers before you take on identity and fraud risk.",
     purpose: "Borrower onboarding, KYC, fraud prevention, and loan application support.",
     stages:
-      "Borrower → identity → phone → NIN/BVN where appropriate → documents → face/liveness → consistency/risk → review → verified profile → lender decision",
+      "Borrower → reusable identity → phone → documents → face/liveness → consistency/risk → review → verified profile → lender decision",
     journey:
       "The lender creates a request. The borrower receives it in the mobile app, consents, and submits evidence. Ontiver runs the selected checks; the lender reviews the dashboard and makes the credit decision. Proof and the audit trail record the verification journey.",
-    claimList: "Identity|phone|NIN/BVN result|documents|face result|consent|risk signals",
+    claimList: "Identity|phone|official record result|documents|face result|consent|risk signals",
     boundary: "Ontiver provides evidence and signals — the lender makes the lending decision.",
     pilotCta: "Book a Lending Pilot",
     pilotPath: "/enterprise/contact",
